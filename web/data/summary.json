@@ -1,12 +1,12 @@
 {
-  "download_dt": "2026-12-22 10:44",
+  "download_dt": "2026-12-23 10:50",
   "ground_parking_capacity": 0,
   "ground_parking_capacity_for_disabled": 0,
   "shops": 406,
   "services": 158,
-  "med": 49,
+  "med": 50,
   "vacant": 48,
-  "food": 108,
+  "food": 107,
   "uncategorized": 1,
   "uncategorized_ids": [
     "node/13720338089"
@@ -29,10 +29,10 @@
     "uslugi_pozostale": 34,
     "beauty": 65,
     "rzeznik": 9,
-    "lodziarnia": 8,
+    "lodziarnia": 7,
+    "weterynarz": 8,
     "odziez_obuwie": 90,
     "drogeria": 11,
-    "weterynarz": 7,
     "kwiaciarnia": 13,
     "optyk": 11,
     "krawiec_szewc": 8,
